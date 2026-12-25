@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lingvanta.github.io/sitemap.xml
